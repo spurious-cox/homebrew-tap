@@ -1,6 +1,6 @@
 cask "stache" do
-  version "2.29.4"
-  sha256 "e86aa7d8d1f09c67feca1816a0aa6f45f335147e624a75dc1e038208cd19380a"
+  version "2.29.5"
+  sha256 "6ff265b2ee3228a47f0e3b6c334125e2ec5cb688d102fda8b9cacd84f7649848"
 
   url "https://github.com/spurious-cox/stache/releases/download/v#{version}/Stache-#{version}.dmg"
   name "Stache"
