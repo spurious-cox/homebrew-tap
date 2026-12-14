@@ -1,6 +1,6 @@
 cask "flache" do
-  version "1.9.0"
-  sha256 "9d565cf464d81ad42fd8a6622e045aed387c47b7c2b79e9160ac6dfd158d89e3"
+  version "1.10.2"
+  sha256 "8b945868376921f9bc5822d929baffa9a3c1362586ce43dadc412d207056f33c"
 
   url "https://github.com/spurious-cox/flache/releases/download/v#{version}/Flache-#{version}.dmg"
   name "Flache"
