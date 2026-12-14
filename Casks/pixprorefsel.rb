@@ -1,6 +1,6 @@
 cask "pixprorefsel" do
-  version "1.6.2"
-  sha256 "60cf33adb8bf0b83fd5191766c692291026b666a3dc1ca1c474fb186e22604d2"
+  version "1.6.5"
+  sha256 "fec2a0c404c3237368808903015a1bf20ceb98d558422e3ba881e086ddcbb7be"
 
   url "https://github.com/spurious-cox/pixprorefsel/releases/download/v#{version}/PixProRefsel-#{version}.dmg"
   name "PixProRefsel"
