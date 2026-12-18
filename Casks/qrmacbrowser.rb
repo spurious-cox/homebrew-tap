@@ -1,6 +1,6 @@
 cask "qrmacbrowser" do
-  version "1.1.0"
-  sha256 "df20a5f867128da36f123cb38fb561f460c0dcf797562adace195819cc9f4d34"
+  version "1.1.1"
+  sha256 "b23767bb14d6160f6fd6292384ed0b1f0be4763dfb096a5fd7d1be92f2c63774"
 
   url "https://github.com/spurious-cox/qrmacbrowser/releases/download/v#{version}/QRMacBrowser-#{version}.dmg"
   name "QRMacBrowser"
