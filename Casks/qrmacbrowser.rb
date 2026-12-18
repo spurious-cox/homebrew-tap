@@ -1,6 +1,6 @@
 cask "qrmacbrowser" do
-  version "1.0.0"
-  sha256 "c31e665ff1de751be8c48a08aad8af42551e4febc9f46fc4998b77960379a2c6"
+  version "1.1.0"
+  sha256 "df20a5f867128da36f123cb38fb561f460c0dcf797562adace195819cc9f4d34"
 
   url "https://github.com/spurious-cox/qrmacbrowser/releases/download/v#{version}/QRMacBrowser-#{version}.dmg"
   name "QRMacBrowser"
@@ -13,7 +13,7 @@ cask "qrmacbrowser" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "QRMacBrowser.app"
 
